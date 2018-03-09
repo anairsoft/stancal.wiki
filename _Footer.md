@@ -1,0 +1,1 @@
+*ANA StanCal* documentation is published under the terms of [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html).
